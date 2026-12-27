@@ -6,8 +6,8 @@
 export const site = {
   name: "North Central Tree Care",
   url: "https://www.northcentraltreecare.com",
-  phoneDisplay: "(978) 555-0198",
-  phoneTel: "+19785550198",
+  phoneDisplay: "(978) 906-9622",
+  phoneTel: "+19789069622",
   email: "hello@northcentraltreecare.com",
   hours: "Monday–Saturday, 7:00 a.m.–6:00 p.m.",
   region: "North Central Massachusetts",
